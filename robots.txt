@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-c86eca344f.fjxax.cn/sitemap.xml
